@@ -21,7 +21,7 @@ const LogStream: React.FC<{ logs: string[], compact?: boolean, isDarkMode: boole
              <div className={`flex flex-col justify-end h-full text-xs font-mono space-y-1 pb-1 ${isDarkMode ? 'text-cyan-300/80' : 'text-sky-700/80'}`}>
                 {logs.slice(-4).map((log, i) => (
                     <div key={i} className="animate-in slide-in-from-bottom-2 fade-in duration-300 truncate">
-                        <span className={`opacity-50 mr-2 ${isDarkMode ? 'text-cyber-accent' : 'text-sky-500'}`}>></span>
+                        <span className={`opacity-50 mr-2 ${isDarkMode ? 'text-cyber-accent' : 'text-sky-500'}`}>&gt;</span>
                         {log}
                     </div>
                 ))}
