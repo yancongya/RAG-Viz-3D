@@ -1,0 +1,81 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <style>
+    /* Default to Dark Mode styles */
+    .logo-dark { display: inline; }
+    .logo-light { display: none; }
+
+    /* Switch to Light Mode styles if preferred */
+    @media (prefers-color-scheme: light) {
+      .logo-dark { display: none; }
+      .logo-light { display: inline; }
+    }
+  </style>
+
+  <!-- ========================================== -->
+  <!-- DARK MODE: CYBER NETWORK (Abstract/Neon) -->
+  <!-- ========================================== -->
+  <g class="logo-dark">
+    <!-- Background -->
+    <rect width="120" height="120" rx="28" fill="#0a0a1f" />
+    
+    <!-- Grid -->
+    <path d="M60 20 V100 M20 60 H100" stroke="#3b3b7e" stroke-width="1" stroke-opacity="0.5" />
+    <circle cx="60" cy="60" r="35" stroke="#3b3b7e" stroke-width="1" stroke-opacity="0.8" stroke-dasharray="4 4" />
+
+    <!-- Connections -->
+    <line x1="60" y1="35" x2="35" y2="75" stroke="#5c5c9e" stroke-width="2" stroke-linecap="round">
+        <animate attributeName="stroke-opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite" />
+    </line>
+    <line x1="60" y1="35" x2="85" y2="75" stroke="#5c5c9e" stroke-width="2" stroke-linecap="round" />
+    <line x1="35" y1="75" x2="85" y2="75" stroke="#5c5c9e" stroke-width="1" stroke-opacity="0.3" />
+
+    <!-- Nodes -->
+    <circle cx="60" cy="35" r="8" fill="#00f0ff" stroke="#00f0ff" stroke-width="2" stroke-opacity="0.5">
+        <animate attributeName="r" values="8;9;8" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="60" cy="35" r="3" fill="#ffffff" />
+
+    <circle cx="35" cy="75" r="7" fill="#ff0055" stroke="#ff0055" stroke-width="2" stroke-opacity="0.5">
+         <animate attributeName="stroke-width" values="1;4;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="35" cy="75" r="2.5" fill="#ffffff" />
+
+    <circle cx="85" cy="75" r="6" fill="#00ff9d" />
+  </g>
+
+  <!-- ========================================== -->
+  <!-- LIGHT MODE: ISOMETRIC CUBE (Clean/Tech)  -->
+  <!-- ========================================== -->
+  <g class="logo-light">
+    <!-- Background -->
+    <rect width="120" height="120" rx="28" fill="#ffffff" />
+    
+    <!-- Cube Structure -->
+    <path d="M60 25 L100 45 L100 85 L60 105 L20 85 L20 45 Z" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2" />
+    <path d="M60 25 L60 65 M60 105 L60 65 M20 45 L60 65 L100 45" stroke="#cbd5e1" stroke-width="2" />
+    
+    <!-- Primary Edges -->
+    <path d="M60 25 L100 45 L60 65 L20 45 Z" fill="#e0f2fe" fill-opacity="0.5" />
+    
+    <!-- Nodes at Vertices -->
+    <!-- Top -->
+    <circle cx="60" cy="25" r="5" fill="#0284c7" />
+    
+    <!-- Right -->
+    <circle cx="100" cy="45" r="5" fill="#0369a1" />
+    
+    <!-- Bottom -->
+    <circle cx="60" cy="105" r="5" fill="#0284c7" />
+    
+    <!-- Left -->
+    <circle cx="20" cy="45" r="5" fill="#0ea5e9" />
+    
+    <!-- Center Hidden Node -->
+    <circle cx="60" cy="65" r="4" fill="#38bdf8" />
+    
+    <!-- Connection Highlight -->
+    <line x1="20" y1="45" x2="60" y2="65" stroke="#0ea5e9" stroke-width="3" stroke-linecap="round" />
+    <line x1="60" y1="25" x2="60" y2="65" stroke="#0ea5e9" stroke-width="3" stroke-linecap="round" />
+  </g>
+</svg>

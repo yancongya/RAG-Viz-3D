@@ -1,0 +1,22 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Clean White Background -->
+  <rect width="120" height="120" rx="24" fill="#ffffff" />
+  
+  <!-- Isometric Cube Construction -->
+  <g transform="translate(60, 65)">
+    <!-- Top Face (Lightest) -->
+    <path d="M0 -40 L35 -20 L0 0 L-35 -20 Z" fill="#38bdf8" />
+    
+    <!-- Right Face (Medium) -->
+    <path d="M0 0 L35 -20 L35 20 L0 40 Z" fill="#0284c7" />
+    
+    <!-- Left Face (Darkest) -->
+    <path d="M-35 -20 L0 0 L0 40 L-35 20 Z" fill="#0369a1" />
+    
+    <!-- Internal Highlight Lines (Subtle structure) -->
+    <path d="M0 0 L0 40" stroke="#ffffff" stroke-width="2" stroke-opacity="0.2" />
+    <path d="M0 0 L35 -20" stroke="#ffffff" stroke-width="2" stroke-opacity="0.2" />
+    <path d="M0 0 L-35 -20" stroke="#ffffff" stroke-width="2" stroke-opacity="0.2" />
+  </g>
+</svg>

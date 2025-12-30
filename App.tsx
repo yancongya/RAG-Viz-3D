@@ -318,12 +318,20 @@ export default function App() {
            
            <div className="w-full max-w-7xl px-6 flex justify-between items-center mb-4">
                 {/* Logo / Title */}
-                <h1 
-                    onClick={() => { setViewMode('viz'); window.location.reload(); }}
-                    className={`text-2xl font-bold bg-clip-text text-transparent select-none cursor-pointer transition-transform active:scale-95 hover:brightness-125 duration-300 ${isDarkMode ? 'bg-gradient-to-r from-cyber-accent to-purple-400' : 'bg-gradient-to-r from-sky-600 to-indigo-600'}`}
-                >
-                    {t.appTitle}
-                </h1>
+                <div className="flex items-center gap-2">
+                    <img
+                        src="/logo.svg"
+                        alt="RAG Viz 3D Logo"
+                        className="w-8 h-8 cursor-pointer"
+                        onClick={() => { setViewMode('viz'); window.location.reload(); }}
+                    />
+                    <h1
+                        onClick={() => { setViewMode('viz'); window.location.reload(); }}
+                        className={`text-2xl font-bold bg-clip-text text-transparent select-none cursor-pointer transition-transform active:scale-95 hover:brightness-125 duration-300 ${isDarkMode ? 'bg-gradient-to-r from-cyber-accent to-purple-400' : 'bg-gradient-to-r from-sky-600 to-indigo-600'}`}
+                    >
+                        {t.appTitle}
+                    </h1>
+                </div>
 
                 {/* Controls (Theme / Lang / Reset) */}
                 <div className="flex items-center gap-2">

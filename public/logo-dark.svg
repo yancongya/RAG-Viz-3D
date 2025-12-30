@@ -1,0 +1,30 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Deep Space Background -->
+  <rect width="120" height="120" rx="24" fill="#0b0b15" />
+  
+  <!-- Network Connections -->
+  <g stroke="#2d2d55" stroke-width="2">
+    <line x1="60" y1="35" x2="35" y2="80" />
+    <line x1="60" y1="35" x2="85" y2="80" />
+    <line x1="35" y1="80" x2="85" y2="80" />
+  </g>
+
+  <!-- Node R: Retrieval (Top - Cyan) -->
+  <circle cx="60" cy="35" r="8" fill="#00f0ff">
+    <animate attributeName="opacity" values="1;0.7;1" dur="3s" repeatCount="indefinite" />
+  </circle>
+  
+  <!-- Node A: Augmented (Left - Pink) -->
+  <circle cx="35" cy="80" r="8" fill="#ff0055">
+    <animate attributeName="opacity" values="1;0.7;1" dur="3s" begin="1s" repeatCount="indefinite" />
+  </circle>
+  
+  <!-- Node G: Generation (Right - Green) -->
+  <circle cx="85" cy="80" r="8" fill="#00ff9d">
+     <animate attributeName="opacity" values="1;0.7;1" dur="3s" begin="2s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Central Energy Core -->
+  <circle cx="60" cy="65" r="2" fill="#ffffff" opacity="0.5" />
+</svg>
