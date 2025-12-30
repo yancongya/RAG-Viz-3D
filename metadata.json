@@ -1,0 +1,5 @@
+{
+  "name": "文档RAG Viz 3D",
+  "description": "A 3D visualization of Retrieval-Augmented Generation (RAG) processes using Gemini to simulate vector embeddings and semantic search.",
+  "requestFramePermissions": []
+}
